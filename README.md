@@ -1,3 +1,5 @@
+
+
 # Semi-Supervised Landmark Tracking in Echocardiography Video via Spatial-Temporal Co-Training and Perception-Aware Attention
 
 Han Wu, Haoyuan Chen, Lin Zhou, Qi Xu, Zhiming Cui, Dinggang Shen  
@@ -71,7 +73,7 @@ python train.py \
 
 ## Testing
 
-`test.py` evaluates detector predictions. The checkpoint can be either a run directory or a `.pth` file.
+`test.py` evaluates detector predictions. The checkpoint can be either a run directory or a `.pth` file. If a run directory is provided, `test.py` loads `best_model.pth` from it.
 
 ```bash
 python test.py \
